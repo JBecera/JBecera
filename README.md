@@ -22,7 +22,7 @@
       <img src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </picture>
   </a>
-  <a href="mailto:jianbrenzcaridobecera@gmail.com">
+  <a href="mailto:jianbrenzbecera@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-FFD32A?style=for-the-badge&logo=gmail&logoColor=black" />
       <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
